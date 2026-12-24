@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FITBEGIN – Homepage Recreation
+
+## Project Overview
+
+FITBEGIN is a responsive fitness website homepage recreated using Next.js. The project focuses on matching the reference design, including its layout, sections, images, navigation and responsive behavior.
+
+## Technologies Used
+
+- Next.js
+- React
+- JavaScript
+- CSS
+- HTML
+
+## Features
+
+- Responsive navigation bar
+- Hero section
+- Top Facilities
+- About section
+- Fitness Services
+- Trainers section
+- Testimonials
+- Blog section
+- Footer
+- Responsive design for desktop, tablet and mobile
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd homepage-recreation
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To create an optimized production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+To run the production version locally:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Environment Configuration
 
-## Deploy on Vercel
+This project does not currently require environment variables or API keys.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+No `.env` file is required for local development.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## API Documentation
+
+This is a frontend-only homepage recreation project.
+
+- No external backend API is currently integrated.
+- No custom API endpoints are currently implemented.
+- Website content is displayed using frontend components and local data.
+
+## Project Structure
+
+```text
+homepage-recreation/
+├── public/
+├── src/
+│   └── app/
+│       ├── favicon.ico
+│       ├── globals.css
+│       ├── layout.js
+│       └── page.js
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── next.config.mjs
+└── README.md
+```
+
+## Deployment
+
+The project can be deployed using Vercel.
+
+1. Push the project to GitHub.
+2. Import the GitHub repository into Vercel.
+3. Select Next.js as the framework.
+4. Click Deploy.
+
+## Author
+
+**Ragul M**
+
